@@ -420,4 +420,22 @@
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
+    <url>
+        <loc>https://plannedltd.co.uk/case-studies/nec4-programme-review-hvdc-converter-station</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://plannedltd.co.uk/case-studies/integrated-master-schedule-subsea-interconnectors</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://plannedltd.co.uk/case-studies/programme-governance-national-roads</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.7</priority>
+    </url>
 </urlset>

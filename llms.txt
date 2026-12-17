@@ -80,6 +80,9 @@ Each engagement has a named lead, every deliverable is reviewed by a senior plan
 - [Credentials](https://plannedltd.co.uk/credentials): company registration, certifications, insurance cover, published policies and procurement registrations.
 - [Planned Academy](https://plannedltd.co.uk/academy): training courses in project planning and controls.
 - [Case studies](https://plannedltd.co.uk/case-studies)
+- [NEC4 programme review: HVDC converter station](https://plannedltd.co.uk/case-studies/nec4-programme-review-hvdc-converter-station)
+- [Integrated master schedule: subsea HVDC interconnectors](https://plannedltd.co.uk/case-studies/integrated-master-schedule-subsea-interconnectors)
+- [Programme governance: national roads portfolio](https://plannedltd.co.uk/case-studies/programme-governance-national-roads)
 - [Industries](https://plannedltd.co.uk/industries): electricity and gas networks, water, highways and civils, rail, and Gulf programmes.
 - [Frequently asked questions](https://plannedltd.co.uk/faq)
 - [Contact](https://plannedltd.co.uk/contact): info@plannedltd.co.uk, 020 4582 4620
