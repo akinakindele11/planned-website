@@ -2733,6 +2733,7 @@ img { max-width: 100%; }
 .cta-section .container { max-width: var(--container); }
 .cta-section h2 { color: #fff; font-weight: 300; font-size: clamp(1.7rem, 1.2rem + 2vw, 2.6rem); max-width: 22ch; }
 .cta-section p { color: rgba(255, 255, 255, 0.75); max-width: 42rem; }
+.cta-section p a { color: #fff; }
 body > .cta-section { margin: 0; }
 main > .cta-section:last-child { margin-bottom: 0; }
 
